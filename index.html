@@ -1,0 +1,97 @@
+<!--  
+    -------------------------------------------------------------------------------
+    ----------  /udemy.antonydev.tech/  -------------------------------------------
+    ----------  /curso-javascrpt-moderno-guia-para-dominar-el-lenguaje/  ----------
+    ----------  /02-blackjack/  ---------------------------------------------------
+    ----------  /index.html  ------------------------------------------------------
+    ------------------------------------------------------------------------------- 
+  -->
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="shortcut icon" href="./assets/favicon/AH.ico" type="image/x-icon">
+    <title> BlackJack </title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
+        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" href="../src/styles/view-transition.css">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+
+    <script src="./assets/libs/underscore-1.13.7-min.js"> </script>
+    <script src="./assets/js/juego.js"> </script>
+
+</head>
+
+<body>
+
+    <!--  -----  Título  -----  -->
+    <header class="titulo">
+        <h1> BlackJack </h1>
+    </header>
+
+    <main class="blackjack">
+
+
+        <!--  -----  Botones  -----  -->
+        <div class="btns__container" id="divBotones">
+            <button class="btn btn-danger" id="btnNuevo"> Nuevo Juego </button>
+            <button class="btn btn-primary" id="btnPedir"> Pedir Cartas </button>
+            <button class="btn btn-primary" id="btnDetener"> Detener </button>
+        </div>
+
+
+        <!--  -----  Jugador 1  -----  -->
+        <div class="jugador-container">
+
+            <h2 class="title-jugador">
+                Jugador 1 -
+                <small> 0 </small>
+            </h2>
+
+            <div class="cartas-container" id="cartasJugador">
+                <!--  Renderizado de las cartas del jugador 1  
+                <img class="carta" src="./assets/cartas/10C.png" alt="Carta 1">
+                <img class="carta" src="./assets/cartas/10S.png" alt="Carta 2">
+                -->
+            </div>
+
+        </div>
+
+
+        <!--  -----  Jugador Computadora  -----  -->
+        <div class="jugador-container">
+
+            <h2 class="title-jugador">
+                Computadora -
+                <small> 0 </small>
+            </h2>
+
+            <div class="cartas-container" id="cartasComputadora">
+                <!--  Renderizado de las cartas del jugador 1  
+                <img class="carta" src="./assets/cartas/10C.png" alt="Carta 1">
+                <img class="carta" src="./assets/cartas/10S.png" alt="Carta 2">
+                -->
+            </div>
+
+
+        </div>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <p> &copy; 2025 BlackJack. Todos los derechos reservados - Curso JavaScript Moderno </p>
+
+    </footer>
+
+</body>
+
+</html>
